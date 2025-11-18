@@ -1,5 +1,16 @@
-/dist
+# Byte-compiled / optimized files
+*.py[cod]
 
-.venv
+# cache files
+__pycache__/
+*.pyc
 
+# distribution / packaging
+build/
+dist/
+
+# virtual environment
+.venv/
+
+# environment variables
 .env
