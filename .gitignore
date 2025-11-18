@@ -9,6 +9,9 @@ __pycache__/
 build/
 dist/
 
+# Jupyter Notebook Test Files
+.ipynb
+
 # virtual environment
 .venv/
 
