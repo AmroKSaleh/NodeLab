@@ -24,6 +24,11 @@ classifiers = [
 Homepage = "https://github.com/AmroKSaleh/NodeLab"
 Issues = "https://github.com/AmroKSaleh/NodeLab/issues"
 
+[project.dependencies]
+dependencies = [
+    "numpy",
+]
+
 [project.optional-dependencies]
 dev = [
     "pytest",
